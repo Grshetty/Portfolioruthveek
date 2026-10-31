@@ -959,6 +959,14 @@ footer .wrap {
   }
 }
 
+/* ---------- Mobile View (max 768px) ---------- */
+@media (max-width: 768px) {
+  h1,
+  .hero .ln {
+    text-align: center;
+  }
+}
+
 /* ---------- Phones (max 560px) ---------- */
 @media (max-width: 560px) {
   .wrap {
@@ -981,6 +989,7 @@ footer .wrap {
 
   h1 {
     margin: 22px 0 20px;
+    text-align: center;
   }
 
   .hb {
