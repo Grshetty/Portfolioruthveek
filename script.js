@@ -19,12 +19,12 @@ var P = [
     ""
   ],
   [
-    "Library System",
-    "Management app",
-    "Practice",
-    "Stores book records in browser Local Storage behind a clean management UI.",
-    ["HTML", "CSS", "Bootstrap", "JS"],
-    ""
+    "SecurXperts Website",
+    "Company website",
+    "Company",
+    "Official company website for SecurXperts Technologies built with React, featuring responsive pages and reusable UI components.",
+    ["React.js", "HTML", "CSS", "JS"],
+    "https://securxperts.com/"
   ],
   [
     "Lens & Lights Media",
@@ -51,7 +51,7 @@ var Q = [
     "Personal",
     "Premium construction website with a cinematic video intro, architectural portfolio, testimonials and a booking and enquiry system.",
     ["HTML5", "CSS3", "JavaScript"],
-    "https://grshetty.github.io/DC/"
+    "https://dhruvantheeraconstructions.vercel.app/"
   ],
   [
     "Trinetra",
@@ -77,46 +77,46 @@ var Q = [
     ["JS", "Chart.js"],
     "https://grshetty.github.io/SalesRegister/"
   ],
-  [
-    "Secured Login",
-    "VAPT-minded login form",
-    "UI",
-    "Input sanitation, password visibility controls and response validation.",
-    ["HTML", "CSS", "JS"],
-    "https://grshetty.github.io/loginform/"
-  ],
-  [
-    "Animated Login",
-    "Glassmorphism login UI",
-    "UI",
-    "Floating labels, hover glow transitions and dynamic focus effects.",
-    ["HTML", "CSS", "JS"],
-    "https://grshetty.github.io/AnimatedLoginForm/"
-  ],
-  [
-    "Archery Game",
-    "Browser sports game",
-    "Game",
-    "Particle collisions and haptic feedback on bullseyes, with 20 starting arrows.",
-    ["HTML", "CSS", "JS"],
-    "https://grshetty.github.io/ArcheryGame/"
-  ],
-  [
-    "Snake Game",
-    "Arcade classic",
-    "Game",
-    "Speed levels, food spawning and persistent high scores.",
-    ["HTML", "CSS", "JS"],
-    "https://grshetty.github.io/SnakeGame/"
-  ],
-  [
-    "Road Crossing",
-    "Arcade game",
-    "Game",
-    "Multi-lane obstacles with progressive speed scaling and high scores.",
-    ["HTML", "CSS", "JS"],
-    "https://grshetty.github.io/RoadCrossGame/"
-  ]
+  // [
+  //   "Secured Login",
+  //   "VAPT-minded login form",
+  //   "UI",
+  //   "Input sanitation, password visibility controls and response validation.",
+  //   ["HTML", "CSS", "JS"],
+  //   "https://grshetty.github.io/loginform/"
+  // ],
+  // [
+  //   "Animated Login",
+  //   "Glassmorphism login UI",
+  //   "UI",
+  //   "Floating labels, hover glow transitions and dynamic focus effects.",
+  //   ["HTML", "CSS", "JS"],
+  //   "https://grshetty.github.io/AnimatedLoginForm/"
+  // ],
+  // [
+  //   "Archery Game",
+  //   "Browser sports game",
+  //   "Game",
+  //   "Particle collisions and haptic feedback on bullseyes, with 20 starting arrows.",
+  //   ["HTML", "CSS", "JS"],
+  //   "https://grshetty.github.io/ArcheryGame/"
+  // ],
+  // [
+  //   "Snake Game",
+  //   "Arcade classic",
+  //   "Game",
+  //   "Speed levels, food spawning and persistent high scores.",
+  //   ["HTML", "CSS", "JS"],
+  //   "https://grshetty.github.io/SnakeGame/"
+  // ],
+  // [
+  //   "Road Crossing",
+  //   "Arcade game",
+  //   "Game",
+  //   "Multi-lane obstacles with progressive speed scaling and high scores.",
+  //   ["HTML", "CSS", "JS"],
+  //   "https://grshetty.github.io/RoadCrossGame/"
+  // ]
 ];
 
 // ==========================================
